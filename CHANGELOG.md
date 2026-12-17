@@ -6,6 +6,14 @@ Format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ---
 
+## [0.1.0-preview.3.0.0] — 2026-12-17
+
+### Added
+
+- **`IDiagramSeriesRelationalModel`** now has a `Color` (`IString`) property
+  holding a hex `#RRGGBB` color. This is a breaking change: existing
+  implementations must provide `Color`.
+
 ## [0.1.0-preview.2.1.0] — 2026-11-11
 
 ### Added

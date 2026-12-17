@@ -12,4 +12,6 @@ public interface IDiagramSeriesRelationalModel
     public IString Label { get; }
 
     public IString Source { get; }
+
+    public IString Color { get; }
 }

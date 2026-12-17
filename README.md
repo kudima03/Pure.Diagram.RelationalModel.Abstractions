@@ -17,12 +17,12 @@ Relational-model interfaces for diagram entities in the **Pure** ecosystem — i
 |-----------|-----------|-------------|
 | `IDiagramRelationalModel` | `Pure.Diagram.RelationalModel.Abstractions` | A diagram entity with identity, title, description, and type reference |
 | `IDiagramTypeRelationalModel` | `Pure.Diagram.RelationalModel.Abstractions` | A diagram type with identity and name |
-| `IDiagramSeriesRelationalModel` | `Pure.Diagram.RelationalModel.Abstractions` | A diagram series with identity, owning diagram reference, label, and source |
+| `IDiagramSeriesRelationalModel` | `Pure.Diagram.RelationalModel.Abstractions` | A diagram series with identity, owning diagram reference, label, source, and color (a hex `#RRGGBB` string) |
 
 ## Design Principles
 
 - **Immutable** — all interfaces expose only `get` properties.
-- **Primitive-typed** — identity expressed as `IGuid`, names and labels as `IString`.
+- **Primitive-typed** — identity expressed as `IGuid`, names, labels, and colors as `IString`.
 - **AOT-compatible** — fully compatible with Native AOT compilation.
 
 ## Dependencies
